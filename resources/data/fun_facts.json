@@ -1,0 +1,77 @@
+[
+  {
+    "title": "Octopuses have three hearts",
+    "body": "Two branchial hearts pump blood through the gills; a third systemic heart pumps oxygenated blood to the rest of the body. Their blood is blue because it uses copper-based hemocyanin instead of iron-based hemoglobin.",
+    "category": "Biology"
+  },
+  {
+    "title": "Honey never spoils",
+    "body": "Archaeologists have found 3,000-year-old honey in Egyptian tombs that was still perfectly edible. Honey's low moisture content, acidic pH, and natural hydrogen peroxide production make it inhospitable to bacteria.",
+    "category": "Science"
+  },
+  {
+    "title": "A day on Venus is longer than a year",
+    "body": "Venus rotates so slowly on its axis that one Venusian day (243 Earth days) is longer than one Venusian year (225 Earth days). It also spins in the opposite direction to most planets.",
+    "category": "Space"
+  },
+  {
+    "title": "The Great Wall is NOT visible from space",
+    "body": "This is a popular myth. The Great Wall is roughly as wide as a highway — far too narrow to see from low Earth orbit without optical aids. Chinese astronaut Yang Liwei confirmed he could not see it during his 2003 mission.",
+    "category": "History"
+  },
+  {
+    "title": "Bananas are berries; strawberries are not",
+    "body": "Botanically, a berry is a fleshy fruit developed from a single flower with one ovary. Bananas qualify. Strawberries — which develop from flowers with multiple ovaries — are actually \"accessory fruits\" or aggregate fruits.",
+    "category": "Biology"
+  },
+  {
+    "title": "There are more chess games than atoms in the observable universe",
+    "body": "The Shannon number estimates there are at least 10^120 possible chess games. The estimated number of atoms in the observable universe is about 10^80. The number of unique games dwarfs the number of atoms by 40 orders of magnitude.",
+    "category": "Math"
+  },
+  {
+    "title": "Sunlight takes about 8 minutes to reach Earth",
+    "body": "Light travels at ~300,000 km/s. The Sun is about 150 million km away. That means the light you see right now left the Sun approximately 8 minutes and 20 seconds ago.",
+    "category": "Space"
+  },
+  {
+    "title": "The word 'algorithm' comes from a mathematician's name",
+    "body": "Muhammad ibn Musa al-Khwarizmi was a 9th-century Persian mathematician whose name, Latinized as 'Algoritmi', gave us 'algorithm'. His book title Al-Kitāb al-mukhtaṣar fī ḥisāb al-jabr also gave us 'algebra'.",
+    "category": "Math"
+  },
+  {
+    "title": "Water can boil and freeze simultaneously",
+    "body": "At the triple point of water (0.01°C and 611.7 Pa), all three phases — liquid, solid, and gas — coexist in thermodynamic equilibrium. This precise condition is used to calibrate thermometers.",
+    "category": "Science"
+  },
+  {
+    "title": "The human brain uses ~20% of your body's energy",
+    "body": "Despite being only ~2% of your body weight, the brain consumes roughly 20% of your resting caloric intake — about 400 calories per day. Most of this energy powers ion pumps that maintain neuron resting potential.",
+    "category": "Biology"
+  },
+  {
+    "title": "Oxford University is older than the Aztec Empire",
+    "body": "Teaching at Oxford began around 1096–1167 AD. The Aztec Empire was founded in 1428. Oxford had been operating for over 250 years before the Aztecs built Tenochtitlan.",
+    "category": "History"
+  },
+  {
+    "title": "Mantis shrimp can see 16 types of color receptors",
+    "body": "Humans have 3 types of photoreceptor cones (red, green, blue). Mantis shrimp have 16. They can perceive ultraviolet, visible, and infrared light — a range of vision we can't even fully describe.",
+    "category": "Biology"
+  },
+  {
+    "title": "The first computer bug was an actual bug",
+    "body": "In 1947, Grace Hopper's team found a moth stuck in a relay of the Harvard Mark II computer, causing an error. They taped it into the logbook with the note 'First actual case of bug being found.' The logbook is preserved at the Smithsonian.",
+    "category": "Science"
+  },
+  {
+    "title": "Cleopatra lived closer in time to the Moon landing than to the pyramids",
+    "body": "The Great Pyramid of Giza was built around 2560 BC. Cleopatra lived around 69–30 BC — about 2,500 years after the pyramids. The Moon landing was 1969 — only ~2,000 years after Cleopatra.",
+    "category": "History"
+  },
+  {
+    "title": "Sharks are older than trees",
+    "body": "Sharks have been around for about 450 million years. The first trees appeared approximately 385 million years ago. Sharks predate trees by 65 million years and have survived all five mass extinction events.",
+    "category": "Biology"
+  }
+]

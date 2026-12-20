@@ -1,0 +1,62 @@
+[
+  {
+    "exercise": "Push-ups",
+    "count": 10,
+    "duration": null,
+    "instruction": "Standard push-ups. Keep your core tight and back flat. Lower your chest to just above the floor."
+  },
+  {
+    "exercise": "Bodyweight squats",
+    "count": 15,
+    "duration": null,
+    "instruction": "Feet shoulder-width apart, toes slightly out. Squat until your thighs are parallel to the floor, then stand."
+  },
+  {
+    "exercise": "Jumping jacks",
+    "count": 20,
+    "duration": null,
+    "instruction": "Full jumping jacks at a comfortable pace. Good for getting blood moving if you've been sitting too long."
+  },
+  {
+    "exercise": "Drink a glass of water",
+    "count": null,
+    "duration": 15,
+    "instruction": "Get up, fill a full glass of water, and drink it. Staying hydrated improves focus and reduces fatigue."
+  },
+  {
+    "exercise": "Neck rolls",
+    "count": null,
+    "duration": 45,
+    "instruction": "Slowly roll your head in a full circle, 3 times each direction. Relieves tension from staring at a screen."
+  },
+  {
+    "exercise": "Wall sit",
+    "count": null,
+    "duration": 30,
+    "instruction": "Back flat against the wall, thighs parallel to the floor, hold for 30 seconds. Builds quad endurance."
+  },
+  {
+    "exercise": "Standing shoulder stretch",
+    "count": null,
+    "duration": 40,
+    "instruction": "Pull one arm across your chest and hold 20 seconds each side. Counters the forward hunch from keyboard use."
+  },
+  {
+    "exercise": "Hip flexor stretch",
+    "count": null,
+    "duration": 60,
+    "instruction": "Kneel on one knee (lunge position), push your hips forward slightly and hold 30 seconds per side. Sitting tightens hip flexors."
+  },
+  {
+    "exercise": "Wrist and finger stretch",
+    "count": null,
+    "duration": 30,
+    "instruction": "Extend one arm, bend your wrist back, gently pull fingers toward you. Hold 15 seconds per hand. Prevents carpal tunnel."
+  },
+  {
+    "exercise": "20-20-20 eye break",
+    "count": null,
+    "duration": 20,
+    "instruction": "Look at something at least 20 feet away for 20 seconds. This relaxes the ciliary muscles in your eyes."
+  }
+]
